@@ -8,4 +8,4 @@ Intygstyper är strukturerade på ett sätt som håller samman intygsspecifika d
 
 3. Intygstjänsten använder sig av funktionalitet utvecklat i java för att bla. persistera, validera, konvertera intygets innehåll. Inga klientresurser är inblandade här eftersom intygstjänsten är en ren backendtjänst)
 
-Syfter med denna modulära paktering och uppdelning av ansvarsområden är för att lättare kunna ändra och skapa nya intygstyper som de respektive "host" applikationerna kan hantera utan vidare utveckling eftersom de hanterar intyg på ett generiskt sätt.
+Syfter med denna modulära paketering och uppdelning av ansvarsområden är för att lättare kunna ändra och skapa nya intygstyper som de respektive "host" applikationerna kan hantera utan vidare utveckling eftersom de hanterar intyg på ett generiskt sätt.
