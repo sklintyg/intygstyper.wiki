@@ -1,4 +1,4 @@
-Intygstyper är strukturerade på ett sätt som håller samman intygsspecifika detaljer och implementationer i en och samma modul. I samma artefakt (jar) paketeras resurser och funktionalitet som sedan används av de "host" applikationer (Mina Intyg, Webcert och Intygstjänsten) som hanterar intyg på olika sätt.
+Intygstyper är strukturerade på ett sätt som håller samman intygsspecifika detaljer och implementationer i en och samma modul. I samma artefakt (jar) paketeras resurser och funktionalitet som sedan används av de "host" applikationer (Mina Intyg, Webcert och Intygstjänsten) som hanterar olika aspekter i ett intygs livscykel.
 
 ![intygsmodules](https://github.com/sklintyg/intygstyper/wiki/img/modules.png)
 
