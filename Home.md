@@ -2,7 +2,7 @@ Intygstyper är strukturerade på ett sätt som håller samman intygsspecifika d
 
 ![intygsmodules](/img/modules.png)
 
-1. webcert laddar klientresurser (css, js, html) som används inuti webcerts webbapp för att _författa_ och _visa intyg_ (för intygstypen fk7263 även hantera frågor och svar mot Försäkringskassan). Webcert applikationen i sig själv har ingen intygsspecifik funktionalitet.
+1. Webcert laddar klientresurser (css, js, html) som används inuti webcerts webbapp för att _författa_ och _visa intyg_ (för intygstypen fk7263 även hantera frågor och svar mot Försäkringskassan). Webcert applikationen i sig själv har ingen intygsspecifik funktionalitet.
 2. Mina intyg applikationen hämtar och använder även den statiska klientresurser från intygsmoduler för att kunna _titta_ på intygen av typen.
 3. Intygstjänsten använder sig av funktionalitet utvecklat i java för att bla. persistera, validera, konvertera intygets innehåll. Inga klientresurser är inblandade här eftersom intygstjänsten är en ren backendtjänst)
 
